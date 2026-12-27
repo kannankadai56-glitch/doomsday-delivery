@@ -1,0 +1,10 @@
+node_modules/
+dist/
+client/public/models/*.tar.gz
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.keystore
+*.jks
+android/keystore.properties

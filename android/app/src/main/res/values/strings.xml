@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Doomsday Delivery</string>
+    <string name="title_activity_main">Doomsday Delivery</string>
+    <string name="package_name">com.doomsday.delivery</string>
+    <string name="custom_url_scheme">com.doomsday.delivery</string>
+</resources>
